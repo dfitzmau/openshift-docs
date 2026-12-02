@@ -1,0 +1,18 @@
+:_mod-docs-content-type: ASSEMBLY
+[id="additional-tutorials"]
+= Additional hands-on learning
+include::includes/common-attributes.adoc[]
+:context: additional-tutorials
+
+
+[role="_abstract"]
+Explore additional learning resources provided by Red{nbsp}Hat for administrators and developers to gain hands-on experience with {product-title}.
+
+// Red{nbsp}Hat Developer learning paths
+include::includes/tutorial-developer-paths.adoc[leveloffset=+1]
+
+// Red{nbsp}Hat Training courses
+include::includes/tutorial-training-courses.adoc[leveloffset=+1]
+
+// Red{nbsp}Hat cheat sheets
+include::includes/tutorial-cheat-sheets.adoc[leveloffset=+1]

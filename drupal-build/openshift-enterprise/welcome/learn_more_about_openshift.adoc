@@ -1,0 +1,310 @@
+:_mod-docs-content-type: ASSEMBLY
+[id="learn_more_about_openshift"]
+= Learn more about {product-title}
+include::includes/common-attributes.adoc[]
+:context: welcome-personas
+
+
+[role="_abstract"]
+To better use {product-title}, you should first learn about and better understand how {product-title} functions.
+
+You can use the following sections to find content to help you learn about {product-title}.
+
+Learning and support::
++
+[options="header",cols="2*",width="%autowidth.stretch"]
+|===
+| Learn about {product-title} |Optional additional resources
+
+|link:https://www.openshift.com/learn/whats-new[What's new in {product-title}]
+|link:https://www.openshift.com/blog?hsLang=en-us[OpenShift blog]
+
+|link:https://access.redhat.com/support/policy/updates/openshift[{product-title} Life Cycle Policy]
+|link:https://access.redhat.com/support/policy/updates/openshift#ocp4_phases[{product-title} life cycle]
+
+|link:https://learn.openshift.com/?extIdCarryOver=true&sc_cid=701f2000001Css5AAC[OpenShift Interactive Learning Portal]
+|link:https://access.redhat.com/articles/4217411[OpenShift Knowledgebase articles]
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/support/#getting-support[Getting support]
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/support/#gathering-data[Gathering data about your cluster]
+
+|===
+
+Architecture::
++
+[options="header",cols="2*",width="%autowidth.stretch"]
+|===
+| Learn about {product-title} |Optional additional resources
+
+| link:https://www.openshift.com/blog/enterprise-kubernetes-with-openshift-part-one?extIdCarryOver=true&sc_cid=701f2000001Css5AAC[Enterprise Kubernetes with OpenShift]
+| link:https://access.redhat.com/articles/4128421[Tested platforms]
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/architecture/#architecture[Architecture]
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/security_and_compliance/#understanding-security[Security and compliance]
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/networking/#understanding-networking[Networking]
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/networking/#ovn-kubernetes-architecture-con[OVN-Kubernetes architecture]
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/backup_and_restore/#backup-restore-overview[Backup and restore]
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/backup_and_restore/#scenario-2-restoring-cluster-state[Restoring to an earlier cluster state]
+
+|===
+
+Installation::
+Explore the following {product-title} installation tasks:
++
+[options="header",cols="2*",width="%autowidth.stretch"]
+|===
+| Learn about installation on {product-title} |Optional additional resources
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/installing/#ocp-installation-overview[{product-title} installation overview]
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/installing/#installing-preparing[Selecting a cluster installation method and preparing it for users]
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/installing/#installing-fips-mode_installing-fips[Installing a cluster in FIPS mode]
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/installing/#agent-installer-fips-compliance_preparing-to-install-with-agent-based-installer[About FIPS compliance]
+
+|===
+
+Other cluster installer tasks::
++
+[options="header",cols="2*",width="%autowidth.stretch"]
+|===
+| Learn about other installer tasks on {product-title} |Optional additional resources
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/installing/#installing-troubleshooting[Troubleshooting installation issues]
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/installing/#validating-an-installation[Validating an installation]
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/storage/#red-hat-openshift-data-foundation[Install {rh-storage-first}]
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/machine_configuration/#mco-coreos-layering[{image-mode-os-caps}]
+
+|===
+
+
+Install a cluster in a restricted network::
++
+[options="header",cols="2*",width="%autowidth.stretch"]
+|===
+|Learn about installing in a restricted network |Optional additional resources
+
+a|link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/disconnected_environments/#index[About disconnected installation mirroring]
+a| If your cluster uses user-provisioned infrastructure, and the cluster does not have full access to the internet, you must mirror the {product-title} installation images.
+
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/installing/#installing-restricted-networks-aws[{aws-first}]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/installing/#installing-restricted-networks-gcp[{gcp-short}]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/installing/#installing-restricted-networks-vsphere[{vmw-short}]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/installing/#installing-ibm-cloud-restricted[{ibm-cloud-name}]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/installing/#preparing-to-install-on-ibm-z[{ibm-z-name} and {ibm-linuxone-name}]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/installing/#installing-restricted-networks-ibm-power[{ibm-power-name}]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/installing/#installing-restricted-networks-bare-metal[bare metal]
+
+|===
+
+Install a cluster in an existing network::
++
+[options="header",cols="2*",width="%autowidth.stretch"]
+|===
+|Learn about installing in a restricted network |Optional additional resources
+
+| If you use an existing Virtual Private Cloud (VPC) in
+link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/installing/#installing-aws-vpc[{aws-first}] or
+link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/installing/#installing-gcp-vpc[{gcp-short}] or an existing
+link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/installing/#installing-azure-vnet[VNet]
+on Microsoft Azure, you can install a cluster.
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/installing/#installation-gcp-shared-vpc-prerequisites_installing-gcp-shared-vpc[Installing a cluster on {gcp-short} into a shared VPC]
+
+|===
+
+Cluster administration::
++
+[options="header",cols="2*",width="%autowidth.stretch"]
+|===
+|Learn about {product-title} cluster activities |Optional additional resources
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/architecture/#architecture-overview-architecture[Understand {product-title} management]
+a|* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/machine_management/#machine-api-overview_overview-of-machine-management[Machine API]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/architecture/#operators-overview_control-plane[Operators]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/etcd/#etc-overview[etcd]
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/installing/#enabling-cluster-capabilities_cluster-capabilities[Enable cluster capabilities]
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/installing/#explanation_of_capabilities_cluster-capabilities[Optional cluster capabilities in {product-title} {product-version}]
+
+|===
+
+Managing cluster components::
++
+[options="header",cols="2*",width="%autowidth.stretch"]
+|===
+|Learn about managing cluster components |Optional additional resources
+
+| Manage link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/machine_management/#machine-mgmt-intro-managing-compute_overview-of-machine-management[compute] and link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/machine_management/#machine-mgmt-intro-managing-control-plane_overview-of-machine-management[control plane] machines with machine sets
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/machine_management/#deploying-machine-health-checks[Deploy machine health checks]
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/machine_management/#applying-autoscaling[Apply autoscaling to an {product-title} cluster]
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/nodes/#nodes-pods-priority[Including pod priority in pod scheduling decisions]
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/registry/#registry-overview[Manage container registries]
+| link:https://access.redhat.com/documentation/en-us/red_hat_quay/[{quay}]
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/authentication_and_authorization/#understanding-authentication[Manage users and groups]
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/authentication_and_authorization/#impersonating-system-admin[Impersonating the system:admin user]
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/authentication_and_authorization/#understanding-authentication[Manage authentication]
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/authentication_and_authorization/#supported-identity-providers_understanding-identity-provider[Supported identity providers]
+
+| Manage link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/security_and_compliance/#replacing-default-ingress[Ingress], link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/security_and_compliance/#api-server-certificates[API server], and link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/security_and_compliance/#add-service-serving[service] certificates
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/networking/#network-policy-apis[Network security]
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/networking/#understanding-networking[Manage networking]
+a|* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/networking/#nw-cluster-network-operator_cluster-network-operator[Cluster Network Operator]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/networking/#understanding-multiple-networks[Multiple network interfaces]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/networking/#about-network-policy[Network policy]
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/operators/#olm-understanding-software-catalog[Manage Operators]
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/operators/#olm-creating-apps-from-installed-operators[Creating applications from installed Operators]
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/windows_container_support_for_openshift/#index[{productwinc} overview]
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/windows_container_support_for_openshift/#understanding-windows-container-workloads_understanding-windows-container-workloads[Understanding Windows container workloads]
+
+|===
+
+
+Changing cluster components::
++
+[options="header",cols="2*",width="%autowidth.stretch"]
+|===
+|Learn more about changing cluster components |Optional additional resources
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/updating_clusters/#intro-to-updates[Introduction to OpenShift updates]
+a|* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/updating_clusters/#updating-cluster-web-console[Updating a cluster using the web console]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/updating_clusters/#updating-cluster-cli[Updating using the CLI]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/disconnected_environments/#about-disconnected-updates[Using the OpenShift Update Service in a disconnected environment]
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/operators/#crd-extending-api-with-crds[Use custom resource definitions (CRDs) to modify the cluster]
+a|* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/operators/#crd-creating-custom-resources-definition_crd-extending-api-with-crds[Create a CRD]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/operators/#crd-managing-resources-from-crds[Manage resources from CRDs]
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/building_applications/#quotas-setting-per-project[Set resource quotas]
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/building_applications/#quotas-setting-across-multiple-projects[Resource quotas across multiple projects]
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/building_applications/#pruning-objects[Prune and reclaim resources]
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/cicd/#builds-build-pruning-advanced-build-operations[Performing advanced builds]
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/scalability_and_performance/#scaling-cluster-monitoring-operator[Scale] and link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/scalability_and_performance/#using-node-tuning-operator[tune] clusters
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/scalability_and_performance/#scalability-and-performance-overview[{product-title} scalability and performance]
+
+|===
+
+Observe a cluster::
++
+[options="header",cols="2*",width="%autowidth.stretch"]
+|===
+|Learn about {product-title} |Optional additional resources
+
+| link:https://docs.redhat.com/en/documentation/red_hat_openshift_distributed_tracing_platform/latest/html/release_notes_for_the_distributed_tracing_platform/distr-tracing-rn[Release notes for the {DTProductName}]
+| link:https://docs.redhat.com/en/documentation/red_hat_openshift_distributed_tracing_platform/latest[{DTProductName}]
+
+| link:https://docs.redhat.com/en/documentation/red_hat_build_of_opentelemetry/latest/html/installing_red_hat_build_of_opentelemetry/install-otel[Red Hat build of OpenTelemetry]
+| link:https://docs.redhat.com/en/documentation/red_hat_build_of_opentelemetry/latest/html/receiving_telemetry_data/otel-receiving-telemetry-data[Receiving telemetry data from multiple clusters]
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/observability/#network-observability-overview[About Network Observability]
+a|* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/observability/#metrics-alerts-dashboards_metrics-alerts-dashboards[Using metrics with dashboards and alerts]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/observability/#network-observability-trafficflow_nw-observe-network-traffic[Observing the network traffic from the Traffic flows view]
+
+| link:https://docs.redhat.com/en/documentation/monitoring_stack_for_red_hat_openshift/latest/html/about_monitoring/about-ocp-monitoring[About {product-title} monitoring]
+a|* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/support/#about-remote-health-monitoring_about-remote-health-monitoring[Remote health monitoring]
+* link:https://docs.redhat.com/en/documentation/power_monitoring_for_red_hat_openshift/latest/html/about_power_monitoring/about-power-monitoring[{PM-title-c} (Technology Preview)]
+
+|===
+
+Storage activities::
++
+[options="header",cols="2*",width="%autowidth.stretch"]
+|===
+|Learn about {product-title} |Optional additional resources
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/storage/#storage-types[Storage types]
+a| * link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/storage/#understanding-persistent-storage[Persistent storage]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/storage/#understanding-ephemeral-storage[Ephemeral storage]
+
+|===
+
+Application Site Reliability Engineer (App SRE)::
++
+[options="header",cols="2*",width="%autowidth.stretch"]
+|===
+|Learn about {product-title} |Optional additional resources
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/building_applications/#building-applications-overview[Building applications overview]
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/building_applications/#working-with-projects[Projects]
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/operators/#olm-what-operators-are[Operators]
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/operators/#cluster-operator-reference[Cluster Operator reference]
+
+|===
+
+Developing applications::
+{product-title} is a platform for developing and deploying containerized applications. Read the following {product-title} documentation, so that you can better understand {product-title} functions:
++
+[options="header",cols="2*",width="%autowidth.stretch"]
+|===
+|Learn about application development in {product-title} |Optional additional resources
+
+| link:https://developers.redhat.com/products/openshift/getting-started#assembly-field-sections-13455[Getting started with OpenShift for developers (interactive tutorial)]
+a|* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/architecture/#understanding-development[Understanding {product-title} development]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/building_applications/#working-with-projects[Working with projects]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/building_applications/#what-deployments-are[Create deployments]
+
+| link:https://developers.redhat.com/[Red Hat Developers site]
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/cicd/#understanding-image-builds[Understanding image builds]
+
+| link:https://developers.redhat.com/products/openshift-dev-spaces/overview[{openshift-dev-spaces-productname} (formerly Red Hat CodeReady Workspaces)]
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/operators/#olm-what-operators-are[Operators]
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/images/#overview-of-images[Create container images]
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/images/#managing-images-overview[Managing images overview]
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/building_applications/#odc-viewing-application-topology_viewing-application-composition-using-topology-view[Viewing application composition using the Topology view]
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/building_applications/#odc-exporting-applications[Exporting applications]
+
+| link:https://docs.openshift.com/pipelines/1.15/about/understanding-openshift-pipelines.html[Understanding {pipelines-shortname}]
+| link:https://docs.openshift.com/pipelines/latest/create/creating-applications-with-cicd-pipelines.html[Create CI/CD Pipelines]
+
+| link:https://docs.openshift.com/gitops/latest/declarative_clusterconfig/configuring-an-openshift-cluster-by-deploying-an-application-with-cluster-configurations.html[Configuring an OpenShift cluster by deploying an application with cluster configurations]
+a|* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/nodes/#nodes-scheduler-taints-tolerations[Controlling pod placement using node taints]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/machine_management/#creating-infrastructure-machinesets[Creating infrastructure machine sets]
+|===
+
+{hcp-capital}::
++
+[options="header",cols="2*",width="%autowidth.stretch"]
+|===
+|Learn about {hcp} |Optional additional resources
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/hosted_control_planes/#hosted-control-planes-overview[Hosted control planes overview]
+a|
+link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/hosted_control_planes/#hosted-control-planes-version-support_hcp-overview[Versioning for {hcp}]
+
+| Preparing to deploy
+a| * link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/hosted_control_planes/#hcp-requirements[Requirements for {hcp}]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/hosted_control_planes/#hcp-sizing-guidance[Sizing guidance for {hcp}]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/hosted_control_planes/#hcp-override-resource-util[Overriding resource utilization measurements]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/hosted_control_planes/#hcp-cli[Installing the {hcp} command-line interface]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/hosted_control_planes/#hcp-distribute-workloads[Distributing hosted cluster workloads]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/hosted_control_planes/#hcp-enable-disable[Enabling or disabling the {hcp} feature]
+
+| Deploying {hcp}
+a| * link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/hosted_control_planes/#hcp-deploy-virt[Deploying {hcp} on {VirtProductName}]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/hosted_control_planes/#hcp-deploy-aws[Deploying {hcp} on {aws-short}]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/hosted_control_planes/#hcp-deploy-bm[Deploying {hcp} on bare metal]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/hosted_control_planes/#hcp-deploy-non-bm[Deploying {hcp} on non-bare-metal agent machines]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/hosted_control_planes/#hcp-deploy-ibmz[Deploying {hcp} on {ibm-z-title}]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/hosted_control_planes/#hcp-deploy-ibm-power[Deploying {hcp} on {ibm-power-title}]
+
+| Deploying {hcp} in a disconnected environment
+a| * link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/hosted_control_planes/#hcp-deploy-dc-bm[Deploying {hcp} on bare metal in a disconnected environment]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/hosted_control_planes/#hcp-deploy-dc-virt[Deploying {hcp} on {VirtProductName} in a disconnected environment]
+
+| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/hosted_control_planes/#hcp-troubleshooting[Troubleshooting {hcp}]
+a| link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/hosted_control_planes/#hosted-control-planes-troubleshooting_hcp-troubleshooting[Gathering information to troubleshoot {hcp}]
+
+|===

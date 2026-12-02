@@ -1,0 +1,61 @@
+:_mod-docs-content-type: ASSEMBLY
+[id="ocp-installation-overview"]
+= {product-title} installation overview
+include::../includes/common-attributes.adoc[]
+:context: ocp-installation-overview
+
+
+[role="_abstract"]
+Learn about the installation methods, requirements, and process for deploying an {product-title} cluster.
+
+include::../includes/installation-overview.adoc[leveloffset=+1]
+
+////
+[role="_additional-resources"]
+.Additional resources
+
+* xref:../../installing/installing_with_agent_based_installer/installing-ove.adoc#installing-ove[Installing a cluster without an external registry]
+////
+
+include::../includes/install-openshift-common-terms.adoc[leveloffset=+2]
+
+include::../includes/installation-process.adoc[leveloffset=+2]
+
+[role="_additional-resources"]
+.Additional resources
+
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/etcd/#recommended-etcd-practices[Recommended etcd practices]
+
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/scalability_and_performance/#master-node-sizing_recommended-control-plane-practices[Control plane node sizing]
+
+* link:https://access.redhat.com/labs/ocpnc/[Red Hat OpenShift Network Calculator]
+
+include::../includes/ipi-verifying-nodes-after-installation.adoc[leveloffset=+2]
+
+[role="_additional-resources"]
+.Additional resources
+
+* xref:bmo-getting-the-baremetalhost-resource_bare-metal-postinstallation-configuration[Getting the BareMetalHost resource]
+
+* xref:ipi-install-following-the-progress-of-the-installation_ipi-install-installing-a-cluster[Following the progress of the installation]
+
+* xref:validating-an-installation[Validating an installation]
+
+* xref:preparing-to-install-with-agent-based-installer[Agent-based Installer]
+
+* link:https://access.redhat.com/documentation/en-us/assisted_installer_for_openshift_container_platform[Assisted Installer for OpenShift Container Platform]
+
+include::../includes/installation-overview-scope-reference.adoc[leveloffset=+2]
+
+include::../includes/installation-openshift-local.adoc[leveloffset=+2]
+
+include::../includes/supported-platforms-for-openshift-clusters.adoc[leveloffset=+1]
+
+[role="_additional-resources"]
+.Additional resources
+
+* xref:installing-preparing-supported-installation-methods-reference_installing-preparing[Supported installation methods for different platforms]
+
+* xref:installing-preparing[Selecting a cluster installation method and preparing it for users]
+
+* link:https://access.redhat.com/labs/ocpnc/[Red Hat OpenShift Network Calculator]

@@ -1,0 +1,27 @@
+// Module included in the following assemblies:
+//
+// installing/installing_aws/installing-aws-china.adoc
+// installing/installing_aws/installing-aws-customizations.adoc
+// installing/installing_aws/installing-aws-government-region.adoc
+// installing/installing_aws/installing-aws-private.adoc
+// installing/installing_aws/installing-aws-user-infra.adoc
+// installing/installing_aws/installing-aws-vpc.adoc
+// installing/installing_aws/installing-restricted-networks-aws.adoc
+
+:_mod-docs-content-type: REFERENCE
+[id="installation-aws-arm-tested-machine-types_{context}"]
+= Tested instance types for AWS on 64-bit ARM infrastructures
+
+[role="_abstract"]
+To ensure cluster stability and performance, use one of the tested {aws-first} 64-bit ARM instance types for your {product-title} machines.
+
+The following {aws-short} 64-bit ARM instance types have been tested with {product-title}.
+
+[NOTE]
+====
+Use the machine types included in the following charts for your {aws-short} ARM instances. If you use an instance type that is not listed in the chart, ensure that the instance size you use matches the minimum resource requirements listed in "Minimum resource requirements for cluster installation".
+====
+
+*Machine types based on 64-bit ARM architecture*
+
+include::./tested_instance_types_aarch64.md[]

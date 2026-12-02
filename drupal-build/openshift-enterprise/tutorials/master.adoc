@@ -1,0 +1,15 @@
+= Tutorials
+:product-author: Red Hat OpenShift Documentation Team
+:product-title: OpenShift Container Platform
+:product-version: 5.0
+:openshift-enterprise:
+:imagesdir: images
+:idseparator: -
+
+include::index.adoc[leveloffset=+1]
+
+include::dev-app-web-console.adoc[leveloffset=+1]
+
+include::dev-app-cli.adoc[leveloffset=+1]
+
+include::additional-tutorials.adoc[leveloffset=+1]

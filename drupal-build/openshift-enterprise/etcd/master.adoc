@@ -1,0 +1,33 @@
+= etcd
+:product-author: Red Hat OpenShift Documentation Team
+:product-title: OpenShift Container Platform
+:product-version: 5.0
+:openshift-enterprise:
+:imagesdir: images
+:idseparator: -
+
+include::etcd-overview.adoc[leveloffset=+1]
+
+include::etcd-practices.adoc[leveloffset=+1]
+
+include::etcd-performance.adoc[leveloffset=+1]
+
+== Backing up and restoring etcd data
+include::etcd-backup-restore/etcd-backup.adoc[leveloffset=+2]
+
+include::etcd-backup-restore/replace-healthy-etcd-member.adoc[leveloffset=+2]
+
+include::etcd-backup-restore/replace-unhealthy-etcd-member.adoc[leveloffset=+2]
+
+include::etcd-backup-restore/etcd-disaster-recovery.adoc[leveloffset=+2]
+
+include::etcd-encrypt.adoc[leveloffset=+1]
+
+== External encryption key management
+include::KMS_v2/index.adoc[leveloffset=+2]
+
+include::KMS_v2/kms-configuring.adoc[leveloffset=+2]
+
+include::KMS_v2/kms-disabling.adoc[leveloffset=+2]
+
+include::etcd-guidance-span.adoc[leveloffset=+1]

@@ -1,0 +1,119 @@
+= Hosted control planes
+:product-author: Red Hat OpenShift Documentation Team
+:product-title: OpenShift Container Platform
+:product-version: 5.0
+:openshift-enterprise:
+:imagesdir: images
+:idseparator: -
+
+include::hcp-release-notes.adoc[leveloffset=+1]
+
+include::index.adoc[leveloffset=+1]
+
+== Preparing to deploy hosted control planes
+include::hcp-prepare/hcp-requirements.adoc[leveloffset=+2]
+
+include::hcp-prepare/hcp-sizing-guidance.adoc[leveloffset=+2]
+
+include::hcp-prepare/hcp-override-resource-util.adoc[leveloffset=+2]
+
+include::hcp-prepare/hcp-cli.adoc[leveloffset=+2]
+
+include::hcp-prepare/hcp-distribute-workloads.adoc[leveloffset=+2]
+
+include::hcp-prepare/hcp-enable-disable.adoc[leveloffset=+2]
+
+== Deploying hosted control planes
+include::hcp-deploy/hcp-deploy-aws.adoc[leveloffset=+2]
+
+include::hcp-deploy/hcp-deploy-azure.adoc[leveloffset=+2]
+
+include::hcp-deploy/hcp-deploy-bm.adoc[leveloffset=+2]
+
+include::hcp-deploy/hcp-deploy-virt.adoc[leveloffset=+2]
+
+include::hcp-deploy/hcp-deploy-non-bm.adoc[leveloffset=+2]
+
+include::hcp-deploy/hcp-deploy-ibmz.adoc[leveloffset=+2]
+
+include::hcp-deploy/hcp-deploy-ibm-power.adoc[leveloffset=+2]
+
+include::hcp-deploy/hcp-deploy-openstack.adoc[leveloffset=+2]
+
+== Managing hosted control planes
+include::hcp-manage/hcp-manage-aws.adoc[leveloffset=+2]
+
+include::hcp-manage/hcp-manage-bm.adoc[leveloffset=+2]
+
+include::hcp-manage/hcp-manage-virt.adoc[leveloffset=+2]
+
+include::hcp-manage/hcp-manage-non-bm.adoc[leveloffset=+2]
+
+include::hcp-manage/hcp-manage-ibm-power.adoc[leveloffset=+2]
+
+include::hcp-manage/hcp-manage-openstack.adoc[leveloffset=+2]
+
+== Deploying hosted control planes in a disconnected environment
+include::hcp-disconnected/hcp-deploy-dc.adoc[leveloffset=+2]
+
+include::hcp-disconnected/hcp-deploy-dc-virt.adoc[leveloffset=+2]
+
+include::hcp-disconnected/hcp-deploy-dc-bm.adoc[leveloffset=+2]
+
+include::hcp-disconnected/disconnected-install-ibmz-hcp.adoc[leveloffset=+2]
+
+include::hcp-disconnected/hcp-dc-monitor.adoc[leveloffset=+2]
+
+include::hcp-certificates.adoc[leveloffset=+1]
+
+include::hcp-updating.adoc[leveloffset=+1]
+
+include::hcp-dual-stream.adoc[leveloffset=+1]
+
+== High availability for hosted control planes
+include::hcp_high_availability/about-hcp-ha.adoc[leveloffset=+2]
+
+include::hcp_high_availability/hcp-recovering-etcd-cluster.adoc[leveloffset=+2]
+
+include::hcp_high_availability/hcp-backup-restore-on-premise.adoc[leveloffset=+2]
+
+include::hcp_high_availability/hcp-backup-restore-aws.adoc[leveloffset=+2]
+
+include::hcp_high_availability/hcp-backup-restore-virt.adoc[leveloffset=+2]
+
+include::hcp_high_availability/hcp-disaster-recovery-aws.adoc[leveloffset=+2]
+
+include::hcp_high_availability/hcp-disaster-recovery-oadp.adoc[leveloffset=+2]
+
+include::hcp_high_availability/hcp-disaster-recovery-oadp-auto.adoc[leveloffset=+2]
+
+include::hcp_high_availability/hcp-backup-etcd-snapshot.adoc[leveloffset=+2]
+
+include::hcp-authentication-authorization.adoc[leveloffset=+1]
+
+include::hcp-machine-config.adoc[leveloffset=+1]
+
+include::hcp-using-feature-gates.adoc[leveloffset=+1]
+
+include::hcp-observability.adoc[leveloffset=+1]
+
+include::hcp-networking.adoc[leveloffset=+1]
+
+include::hcp-troubleshooting.adoc[leveloffset=+1]
+
+== Destroying a hosted cluster
+include::hcp-destroy/hcp-destroy-aws.adoc[leveloffset=+2]
+
+include::hcp-destroy/hcp-destroy-bm.adoc[leveloffset=+2]
+
+include::hcp-destroy/hcp-destroy-virt.adoc[leveloffset=+2]
+
+include::hcp-destroy/hcp-destroy-ibmz.adoc[leveloffset=+2]
+
+include::hcp-destroy/hcp-destroy-ibm-power.adoc[leveloffset=+2]
+
+include::hcp-destroy/hcp-destroy-openstack.adoc[leveloffset=+2]
+
+include::hcp-destroy/hcp-destroy-non-bm.adoc[leveloffset=+2]
+
+include::hcp-import.adoc[leveloffset=+1]

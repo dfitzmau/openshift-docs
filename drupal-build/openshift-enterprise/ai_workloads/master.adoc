@@ -1,0 +1,64 @@
+= AI workloads
+:product-author: Red Hat OpenShift Documentation Team
+:product-title: OpenShift Container Platform
+:product-version: 5.0
+:openshift-enterprise:
+:imagesdir: images
+:idseparator: -
+
+include::index.adoc[leveloffset=+1]
+
+== Red Hat build of Kueue
+include::kueue/about-kueue.adoc[leveloffset=+2]
+
+include::kueue/release-notes.adoc[leveloffset=+2]
+
+include::kueue/install-kueue.adoc[leveloffset=+2]
+
+include::kueue/install-disconnected.adoc[leveloffset=+2]
+
+include::kueue/integrating-lws.adoc[leveloffset=+2]
+
+include::kueue/integrating-jobset.adoc[leveloffset=+2]
+
+include::kueue/kueue-dra-integrating-dynamic-resource-allocation.adoc[leveloffset=+2]
+
+include::kueue/rbac-permissions.adoc[leveloffset=+2]
+
+include::kueue/configuring-quotas.adoc[leveloffset=+2]
+
+include::kueue/managing-workloads.adoc[leveloffset=+2]
+
+include::kueue/monitoring-pending-workloads.adoc[leveloffset=+2]
+
+include::kueue/using-cohorts.adoc[leveloffset=+2]
+
+include::kueue/configuring-fairsharing.adoc[leveloffset=+2]
+
+include::kueue/admission-fair-sharing.adoc[leveloffset=+2]
+
+include::kueue/gangscheduling.adoc[leveloffset=+2]
+
+include::kueue/running-kueue-jobs.adoc[leveloffset=+2]
+
+include::kueue/getting-support.adoc[leveloffset=+2]
+
+== Leader Worker Set Operator
+include::leader_worker_set/index.adoc[leveloffset=+2]
+
+include::leader_worker_set/lws-release-notes.adoc[leveloffset=+2]
+
+include::leader_worker_set/lws-managing.adoc[leveloffset=+2]
+
+include::leader_worker_set/lws-uninstalling.adoc[leveloffset=+2]
+
+== JobSet Operator
+include::jobset_operator/index.adoc[leveloffset=+2]
+
+include::jobset_operator/jobset-release-notes.adoc[leveloffset=+2]
+
+include::jobset_operator/jobset-install.adoc[leveloffset=+2]
+
+include::jobset_operator/managing-jobset.adoc[leveloffset=+2]
+
+include::jobset_operator/jobset-uninstall.adoc[leveloffset=+2]

@@ -1,0 +1,52 @@
+:_mod-docs-content-type: ASSEMBLY
+include::../includes/common-attributes.adoc[]
+[id="installing-aws-account"]
+= Configuring an {aws-short} account
+
+:context: installing-aws-account
+
+
+[role="_abstract"]
+
+To ensure {product-title} can successfully install and run the cluster in {aws-first}, you must configure an {aws-short} account with the correct identity and permissions before you start the installation.
+
+include::../includes/installation-aws-route53.adoc[leveloffset=+1]
+
+include::../includes/nw-endpoint-route53.adoc[leveloffset=+2]
+
+include::../includes/installation-aws-limits.adoc[leveloffset=+1]
+
+[role="_additional-resources"]
+.Additional resources
+* link:https://docs.aws.amazon.com/general/latest/gr/aws_service_limits.html[Service Limits ({aws-short} documentation)]
+* link:https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html[Regions and Zones ({aws-short} documentation)]
+* link:https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html[NAT Gateways ({aws-short} documentation)]
+* link:https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html[Elastic IP Addresses ({aws-short} documentation)]
+* link:https://aws.amazon.com/about-aws/global-infrastructure[Region map ({aws-short} documentation)]
+* link:https://aws.amazon.com/elasticloadbalancing[Elastic load balancing ({aws-short} documentation)]
+
+include::../includes/installation-aws-permissions.adoc[leveloffset=+1]
+
+include::../includes/installation-aws-iam-user.adoc[leveloffset=+1]
+
+include::../includes/installation-aws-iam-policies-about.adoc[leveloffset=+1]
+
+include::../includes/installation-aws-permissions-iam-roles.adoc[leveloffset=+2]
+
+include::../includes/installation-aws-add-iam-roles.adoc[leveloffset=+2]
+
+[role="_additional-resources"]
+.Additional resources
+* xref:installation-launching-installer_installing-aws-customizations[Deploying the cluster]
+
+include::../includes/installation-aws-access-analyzer.adoc[leveloffset=+2]
+
+include::../includes/installation-aws-marketplace.adoc[leveloffset=+1]
+
+include::../includes/installation-aws-regions.adoc[leveloffset=+1]
+
+[role="_additional-resources"]
+.Additional resources
+* xref:installing-aws-default[Quickly install a cluster]
+* xref:installing-aws-customizations[Install a cluster with cloud customizations on installer-provisioned infrastructure]
+* xref:installing-aws-user-infra[Installing a cluster on user-provisioned infrastructure in AWS by using CloudFormation templates]

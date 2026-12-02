@@ -1,0 +1,98 @@
+:_mod-docs-content-type: ASSEMBLY
+[id="installing-aws-vpc"]
+= Installing a cluster on AWS into an existing VPC
+include::../../includes/common-attributes.adoc[]
+:context: installing-aws-vpc
+
+
+[role="_abstract"]
+In {product-title} version {product-version}, you can install a cluster into an existing {aws-short} Virtual Private Cloud (VPC) on Amazon Web Services (AWS). The installation program provisions the rest of the required infrastructure, which you can further customize. To customize the installation, you modify parameters in the `install-config.yaml` file before you install the cluster.
+
+include::../../includes/installing-aws-vpc-prereqs.adoc[leveloffset=+1]
+
+include::../../includes/installation-aws-dualstack-ipv6-subnet-requirements.adoc[leveloffset=+2]
+
+include::../../includes/installation-custom-aws-vpc.adoc[leveloffset=+1]
+
+include::../../includes/installation-aws-security-groups.adoc[leveloffset=+2]
+
+include::../../includes/installation-aws-permissions-iam-shared-vpc.adoc[leveloffset=+2]
+
+include::../../includes/installation-initializing.adoc[leveloffset=+1]
+
+[role="_additional-resources"]
+.Additional resources
+* xref:installation-config-parameters-aws[Installation configuration parameters for AWS]
+
+include::../../includes/installation-minimum-resource-requirements.adoc[leveloffset=+2]
+
+[role="_additional-resources"]
+.Additional resources
+
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/scalability_and_performance/#optimizing-storage[Optimizing storage]
+
+include::../../includes/installation-aws-tested-machine-types.adoc[leveloffset=+2]
+
+include::../../includes/installation-aws-arm-tested-machine-types.adoc[leveloffset=+2]
+
+include::../../includes/installing-aws-managing-dns-solution.adoc[leveloffset=+2]
+
+include::../../includes/installation-aws-config-yaml-customizations.adoc[leveloffset=+2]
+
+[role="_additional-resources"]
+.Additional resources
+
+* xref:installation-config-parameters-aws[Installation configuration parameters for AWS]
+
+include::../../includes/installation-configure-proxy.adoc[leveloffset=+2]
+
+include::../../includes/installation-applying-aws-security-groups.adoc[leveloffset=+2]
+
+// Allocating Load Balancers to Specific Subnets
+include::../../includes/allocating-load-balancers.adoc[leveloffset=+2]
+
+// Allocating API and Ingress Load Balancers to Specific Subnets on AWS
+include::../../includes/nw-allocating-load-balancers-to-subnets.adoc[leveloffset=+3]
+
+// Specifying AWS Subnets for OpenShift Ingress Load Balancers at Installation
+include::../../includes/nw-allocate-load-balancers-to-subnets-procedure.adoc[leveloffset=+3]
+
+// Alternatives to storing administrator-level secrets in the kube-system project
+include::../../includes/installing-aws-alternatives-storing-secrets.adoc[leveloffset=+1]
+
+//Manually creating long-term credentials
+include::../../includes/manually-create-identity-access-management.adoc[leveloffset=+2]
+
+//Supertask: Configuring an AWS cluster to use short-term credentials
+include::../../includes/config-aws-short-term-creds.adoc[leveloffset=+2]
+
+//Task part 1: Configuring the Cloud Credential Operator utility
+include::../../includes/cco-ccoctl-configuring.adoc[leveloffset=+3]
+
+//Task part 2a: Creating the required AWS resources all at once
+include::../../includes/cco-ccoctl-creating-at-once.adoc[leveloffset=+3]
+
+//Task part 2b: Creating the required AWS resources individually
+include::../../includes/cco-ccoctl-creating-individually.adoc[leveloffset=+3]
+
+//Task part 3: Incorporating the Cloud Credential Operator utility manifests
+include::../../includes/cco-ccoctl-install-creating-manifests.adoc[leveloffset=+3]
+
+include::../../includes/installation-launching-installer.adoc[leveloffset=+1]
+
+include::../../includes/installation-aws-provisioning-dns-records.adoc[leveloffset=+1]
+
+include::../../includes/cli-logging-in-kubeadmin.adoc[leveloffset=+1]
+
+include::../../includes/logging-in-by-using-the-web-console.adoc[leveloffset=+1]
+
+[role="_additional-resources"]
+[id="additional-resources_{context}"]
+== Additional resources
+
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/web_console/#web-console[Accessing the web console]
+* xref:validating-an-installation[Validating an installation]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/postinstallation_configuration/#available_cluster_customizations[Customize your cluster]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/support/#remote-health-reporting[Enable or disable remote health reporting]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/postinstallation_configuration/#manually-removing-cloud-creds_changing-cloud-credentials-configuration[Removing cloud provider credentials]
+* xref:installing-aws-outposts[Extending an AWS VPC cluster into an AWS Outpost]

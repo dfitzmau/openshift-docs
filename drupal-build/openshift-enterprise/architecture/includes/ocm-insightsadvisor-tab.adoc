@@ -1,0 +1,14 @@
+// Module included in the following assemblies:
+//
+// ocm/ocm-overview.adoc
+
+:_mod-docs-content-type: CONCEPT
+[id="ocm-insightsadvisor-tab_{context}"]
+= {red-hat-lightspeed} Advisor tab
+
+[role="_abstract"]
+The **{red-hat-lightspeed} Advisor** tab uses the Remote Health functionality of the {product-title} to identify and mitigate risks to security, performance, availability, and stability.
+
+.Additional resources
+
+* link:https://docs.openshift.com/container-platform/latest/support/getting-support.html[Identify and resolve cluster issues with {red-hat-lightspeed}]

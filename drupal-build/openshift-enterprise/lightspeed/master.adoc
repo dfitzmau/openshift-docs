@@ -1,0 +1,10 @@
+= OpenShift Lightspeed
+:product-author: Red Hat OpenShift Documentation Team
+:product-title: OpenShift Container Platform
+:product-version: 5.0
+:openshift-enterprise:
+:imagesdir: images
+:idseparator: -
+
+== About OpenShift Lightspeed
+include::about/ols-openshift-lightspeed-overview.adoc[leveloffset=+2]

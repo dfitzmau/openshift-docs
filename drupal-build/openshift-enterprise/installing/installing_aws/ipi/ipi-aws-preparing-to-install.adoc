@@ -1,0 +1,61 @@
+:_mod-docs-content-type: ASSEMBLY
+[id="ipi-aws-preparing-to-install"]
+= Preparing to install a cluster on AWS
+include::../../includes/common-attributes.adoc[]
+:context: ipi-aws-preparing-to-install
+
+
+[role="_abstract"]
+To install an {product-title} cluster on {aws-first}, you must verify your internet connectivity, download the installation program, install the {oc-first}, and generate an SSH key pair.
+
+If required, you also need to manually create long-term credentials for {aws-short} or configure an {aws-short} cluster to use short-term credentials with Amazon Web Services Security Token Service ({aws-short} STS).
+
+The following list outlines in detail the steps to prepare to install an {product-title} cluster on {aws-short}:
+
+* Verifying internet connectivity for your cluster.
+
+* Configuring an {aws-short} account. For more information, see "Configuring an {aws-short} account".
+
+* Downloading the installation program.
++
+[NOTE]
+====
+If you are installing in a disconnected environment, you extract the installation program from the mirrored content. For more information, see "Mirroring images for a disconnected installation".
+====
+* Installing the {oc-first}.
++
+[NOTE]
+====
+If you are installing in a disconnected environment, install `oc` to the mirror host.
+====
+* Generating an SSH key pair. You can use this key pair to authenticate into the {product-title} cluster's nodes after it is deployed.
+
+* If the cloud identity and access management (IAM) APIs are not accessible in your environment, or if you do not want to store an administrator-level credential secret in the `kube-system` namespace, manually creating long-term credentials for {aws-short} or configuring an {aws-short} cluster to use short-term credentials with ({aws-short} STS).
+For more information, see "Manually creating long-term credentials" and "Configuring an {aws-short} cluster to use short-term credentials".
+
+include::../../includes/cluster-entitlements.adoc[leveloffset=+1]
+
+include::../../includes/installation-obtaining-installer.adoc[leveloffset=+1]
+
+// Installing the OpenShift CLI on Linux
+include::../../includes/cli-installing-cli-linux.adoc[leveloffset=+1]
+
+// Installing the OpenShift CLI on Windows
+include::../../includes/cli-installing-cli-windows.adoc[leveloffset=+1]
+
+// Installing the OpenShift CLI on macOS
+include::../../includes/cli-installing-cli-macos.adoc[leveloffset=+1]
+
+include::../../includes/ssh-agent-using.adoc[leveloffset=+1]
+
+include::../../includes/cluster-telemetry.adoc[leveloffset=+1]
+
+[role="_additional-resources"]
+[id="additional-resources_{context}"]
+== Additional resources
+
+* xref:installing-aws-account[Configuring an {aws-short} account]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/disconnected_environments/#installing-mirroring-installation-images[Mirroring images for a disconnected installation]
+* xref:manually-create-iam_installing-aws-customizations[Manually creating long-term credentials]
+* xref:installing-aws-with-short-term-creds_installing-aws-customizations[Configuring an {aws-short} cluster to use short-term credentials]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/support/#about-remote-health-monitoring[Understand remote health monitoring capabilities]

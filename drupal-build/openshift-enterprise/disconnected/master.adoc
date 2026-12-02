@@ -1,0 +1,41 @@
+= Disconnected environments
+:product-author: Red Hat OpenShift Documentation Team
+:product-title: OpenShift Container Platform
+:product-version: 5.0
+:openshift-enterprise:
+:imagesdir: images
+:idseparator: -
+
+include::about.adoc[leveloffset=+1]
+
+include::connected-to-disconnected.adoc[leveloffset=+1]
+
+include::index.adoc[leveloffset=+1]
+
+include::installing-mirroring-creating-registry.adoc[leveloffset=+1]
+
+== Mirroring images by using oc-mirror plugin
+include::oc_mirror_v2/oc-mirror-v2-release-notes.adoc[leveloffset=+2]
+
+include::oc_mirror_v2/about-installing-oc-mirror-v2.adoc[leveloffset=+2]
+
+include::oc_mirror_v2/oc-mirror-migration-v1-to-v2.adoc[leveloffset=+2]
+
+include::installing-mirroring-installation-images.adoc[leveloffset=+1]
+
+include::installing.adoc[leveloffset=+1]
+
+include::using-olm.adoc[leveloffset=+1]
+
+include::configuring-registry-external.adoc[leveloffset=+1]
+
+== Updating a cluster in a disconnected environment
+include::updating/index.adoc[leveloffset=+2]
+
+include::updating/mirroring-image-repository.adoc[leveloffset=+2]
+
+include::updating/disconnected-update-osus.adoc[leveloffset=+2]
+
+include::updating/disconnected-update.adoc[leveloffset=+2]
+
+include::updating/uninstalling-osus.adoc[leveloffset=+2]

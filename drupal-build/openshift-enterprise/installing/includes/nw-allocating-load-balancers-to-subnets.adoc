@@ -1,0 +1,10 @@
+// Module included in the following assemblies:
+//
+// *networking/allocating-load-balancers.adoc
+
+:_mod-docs-content-type: CONCEPT
+[id="nw-allocating-load-balancers-to-subnets_{context}"]
+= Allocating API and Ingress load balancers to specific subnets on AWS
+
+[role="_abstract"]
+You can control the network placement of {product-title} load balancers on {aws-short} by defining subnets from the virtual private cloud (VPC) and assigning them roles in the `platform.aws.vpc.subnets` section of `install-config.yaml`.

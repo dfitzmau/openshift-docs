@@ -1,0 +1,22 @@
+:_mod-docs-content-type: ASSEMBLY
+[id="installing-alibaba-assisted-installer"]
+= Installing a cluster on Alibaba Cloud by using the Assisted Installer
+include::../includes/common-attributes.adoc[]
+:context: installing-alibaba-assisted-installer
+
+
+[role="_abstract"]
+You can install an {product-title} cluster on {alibaba} using the {ai-full}.
+
+{alibaba} provides a broad range of cloud computing and data storage services to online businesses and global enterprises.
+
+:FeatureName: Installing {alibaba} with {ai-full}
+include::../includes/technology-preview.adoc[]
+
+include::../includes/alibaba-ai-installing.adoc[leveloffset=+1]
+
+.Additional resources
+
+* link:https://docs.redhat.com/en/documentation/assisted_installer_for_openshift_container_platform/2025[Installing {product-title} with the {ai-full}]
+
+include::../includes/alibaba-ai-converting-image-to-qcow2.adoc[leveloffset=+1]

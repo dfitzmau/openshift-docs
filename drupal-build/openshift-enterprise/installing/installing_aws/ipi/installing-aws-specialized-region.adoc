@@ -1,0 +1,137 @@
+:_mod-docs-content-type: ASSEMBLY
+[id="installing-aws-specialized-region"]
+= Installing a cluster on {aws-short} into a specialized region
+include::../../includes/common-attributes.adoc[]
+:context: installing-aws-specialized-region
+
+
+[role="_abstract"]
+You can install a cluster on {aws-first} into specialized regions, including secret and top secret regions, government regions, and China regions. To configure the region, modify parameters in the `install-config.yaml` file before you install the cluster.
+
+The following specialized regions are supported:
+
+.Specialized regions
+|====
+|Region type|Supported regions
+
+|China
+a|
+* `cn-north-1` (Beijing)
+* `cn-northwest-1` (Ningxia)
+
+|Secret and Top Secret
+a|
+* `us-isob-east-1` (SC2S)
+* `us-iso-east-1` (C2S)
+
+|Government
+a|
+* `us-gov-east-1`
+* `us-gov-west-1`
+
+|====
+
+[WARNING]
+====
+In {product-title} {product-version}, the installation program uses Cluster API instead of Terraform to provision cluster infrastructure during installations on AWS. Installing a cluster on {aws-short} into a secret or top-secret region by using the Cluster API implementation has not been tested as of the release of {product-title} {product-version}. This document will be updated when installation into a secret region has been tested.
+
+There is a known issue with Network Load Balancers' support for security groups in secret or top secret regions that causes installations in these regions to fail. For more information, see "OCPBUGS-33311".
+
+The maximum supported MTU in the {aws-short} SC2S and C2S regions is not the same as
+the public regions. For more information about configuring MTU during installation,
+see the _Cluster Network Operator configuration object_ section in _Installing
+a cluster on {aws-short} with network customizations_
+====
+
+include::../../includes/installing-aws-specialized-region-prereqs.adoc[leveloffset=+1]
+
+include::../../includes/installation-aws-about-government-region.adoc[leveloffset=+1]
+
+include::../../includes/installation-aws-marketplace-government.adoc[leveloffset=+1]
+
+[role="_additional-resources"]
+.Additional resources
+* xref:installation-config-parameters-aws[Installation configuration parameters for AWS]
+
+include::../../includes/installation-aws-regions-with-no-ami.adoc[leveloffset=+1]
+
+include::../../includes/private-clusters-default.adoc[leveloffset=+1]
+
+include::../../includes/private-clusters-about-aws.adoc[leveloffset=+2]
+
+include::../../includes/installation-custom-aws-vpc.adoc[leveloffset=+1]
+
+include::../../includes/installation-aws-security-groups.adoc[leveloffset=+2]
+
+include::../../includes/installation-aws-upload-custom-rhcos-ami.adoc[leveloffset=+1]
+
+[role="_additional-resources"]
+.Additional resources
+* link:https://docs.aws.amazon.com/vm-import/latest/userguide/vmimport-import-snapshot.html[Import a disk as an EBS snapshot using VM Import/Export ({aws-short} documentation)]
+* link:https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/creating-an-ami-ebs.html#creating-launching-ami-from-snapshot[Create an AMI from a snapshot ({aws-short} documentation)]
+
+include::../../includes/installation-initializing-manual.adoc[leveloffset=+1]
+
+[role="_additional-resources"]
+.Additional resources
+* xref:installation-config-parameters-aws[Installation configuration parameters for AWS]
+
+include::../../includes/installation-aws-config-yaml-customizations.adoc[leveloffset=+2]
+
+[role="_additional-resources"]
+.Additional resources
+
+* xref:installation-config-parameters-aws[Installation configuration parameters for AWS]
+
+include::../../includes/installation-minimum-resource-requirements.adoc[leveloffset=+2]
+
+[role="_additional-resources"]
+.Additional resources
+
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/scalability_and_performance/#optimizing-storage[Optimizing storage]
+
+include::../../includes/installation-aws-tested-machine-types.adoc[leveloffset=+2]
+
+include::../../includes/installation-aws-arm-tested-machine-types.adoc[leveloffset=+2]
+
+include::../../includes/installation-configure-proxy.adoc[leveloffset=+2]
+
+include::../../includes/installation-applying-aws-security-groups.adoc[leveloffset=+2]
+
+// Alternatives to storing administrator-level secrets in the kube-system project
+include::../../includes/installing-aws-alternatives-storing-secrets.adoc[leveloffset=+1]
+
+//Manually creating long-term credentials
+include::../../includes/manually-create-identity-access-management.adoc[leveloffset=+2]
+
+//Supertask: Configuring an AWS cluster to use short-term credentials
+include::../../includes/config-aws-short-term-creds.adoc[leveloffset=+2]
+
+//Task part 1: Configuring the Cloud Credential Operator utility
+include::../../includes/cco-ccoctl-configuring.adoc[leveloffset=+3]
+
+//Task part 2a: Creating the required AWS resources all at once
+include::../../includes/cco-ccoctl-creating-at-once.adoc[leveloffset=+3]
+
+//Task part 2b: Creating the required AWS resources individually
+include::../../includes/cco-ccoctl-creating-individually.adoc[leveloffset=+3]
+
+//Task part 3: Incorporating the Cloud Credential Operator utility manifests
+include::../../includes/cco-ccoctl-install-creating-manifests.adoc[leveloffset=+3]
+
+include::../../includes/installation-launching-installer.adoc[leveloffset=+1]
+
+include::../../includes/cli-logging-in-kubeadmin.adoc[leveloffset=+1]
+
+include::../../includes/logging-in-by-using-the-web-console.adoc[leveloffset=+1]
+
+[role="_additional-resources"]
+[id="additional-resources_{context}"]
+== Additional resources
+
+* link:https://issues.redhat.com/browse/OCPBUGS-33311[OCPBUGS-33311]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/web_console/#web-console[Accessing the web console]
+* xref:validating-an-installation[Validating an installation]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/postinstallation_configuration/#available_cluster_customizations[Customize your cluster]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/support/#remote-health-reporting[Enable or disable remote health reporting]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/postinstallation_configuration/#manually-removing-cloud-creds_changing-cloud-credentials-configuration[Removing cloud provider credentials]

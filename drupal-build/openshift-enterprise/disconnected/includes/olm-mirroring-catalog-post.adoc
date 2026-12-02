@@ -1,0 +1,10 @@
+// Module included in the following assemblies:
+//
+// * installing/disconnected_install/installing-mirroring-installation-images.adoc
+
+:_mod-docs-content-type: CONCEPT
+[id="olm-mirror-catalog-post_{context}"]
+= Postinstallation requirements
+
+[role="_abstract"]
+After mirroring the catalog and completing the cluster installation, you must create `ImageContentSourcePolicy` and `CatalogSource` objects from the manifests directory to enable installation of Operators from the software catalog.

@@ -1,0 +1,57 @@
+= CI/CD
+:product-author: Red Hat OpenShift Documentation Team
+:product-title: OpenShift Container Platform
+:product-version: 5.0
+:openshift-enterprise:
+:imagesdir: images
+:idseparator: -
+
+== CI/CD overview
+include::overview/index.adoc[leveloffset=+2]
+
+== Builds using Shipwright
+include::builds_using_shipwright/overview-openshift-builds.adoc[leveloffset=+2]
+
+== Builds using BuildConfig
+include::builds/understanding-image-builds.adoc[leveloffset=+2]
+
+include::builds/understanding-buildconfigs.adoc[leveloffset=+2]
+
+include::builds/creating-build-inputs.adoc[leveloffset=+2]
+
+include::builds/managing-build-output.adoc[leveloffset=+2]
+
+include::builds/build-strategies.adoc[leveloffset=+2]
+
+include::builds/custom-builds-buildah.adoc[leveloffset=+2]
+
+include::builds/basic-build-operations.adoc[leveloffset=+2]
+
+include::builds/triggering-builds-build-hooks.adoc[leveloffset=+2]
+
+include::builds/advanced-build-operations.adoc[leveloffset=+2]
+
+include::builds/running-entitled-builds.adoc[leveloffset=+2]
+
+include::builds/securing-builds-by-strategy.adoc[leveloffset=+2]
+
+include::builds/build-configuration.adoc[leveloffset=+2]
+
+include::builds/troubleshooting-builds.adoc[leveloffset=+2]
+
+include::builds/setting-up-trusted-ca.adoc[leveloffset=+2]
+
+== Pipelines
+include::pipelines/about-pipelines.adoc[leveloffset=+2]
+
+== GitOps
+include::gitops/about-redhat-openshift-gitops.adoc[leveloffset=+2]
+
+== Jenkins
+include::jenkins/images-other-jenkins.adoc[leveloffset=+2]
+
+include::jenkins/images-other-jenkins-agent.adoc[leveloffset=+2]
+
+include::jenkins/migrating-from-jenkins-to-openshift-pipelines.adoc[leveloffset=+2]
+
+include::jenkins/important-changes-to-openshift-jenkins-images.adoc[leveloffset=+2]

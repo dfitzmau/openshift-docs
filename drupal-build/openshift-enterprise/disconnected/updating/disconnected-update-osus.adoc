@@ -1,0 +1,101 @@
+:_mod-docs-content-type: ASSEMBLY
+[id="updating-disconnected-cluster-osus"]
+= Updating a cluster in a disconnected environment using the OpenShift Update Service
+include::../includes/common-attributes.adoc[]
+:context: updating-disconnected-cluster-osus
+
+
+[role="_abstract"]
+You can install and configure the OpenShift Update Service (OSUS) in a disconnected environment to get an update experience similar to the connected clusters.
+
+The following steps outline the high-level workflow about updating a cluster in a disconnected environment by using OSUS:
+
+. Configure access to a secured registry.
+
+. Update the global cluster pull secret to access your mirror registry.
+
+. Install the OSUS Operator.
+
+. Create a graph data container image for the OpenShift Update Service.
+
+. Install the OSUS application and configure your clusters to use the OpenShift Update Service in your environment.
+
+. Perform a supported update procedure from the documentation as you would with a connected cluster.
+
+// Using the OpenShift Update Service in a disconnected environment
+include::../includes/disconnected-osus-overview.adoc[leveloffset=+1]
+
+[role="_additional-resources"]
+.Additional resources
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/updating_clusters/#update-service-about_understanding-openshift-updates[About the OpenShift Update Service]
+
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/updating_clusters/#understanding-update-channels-releases[Understanding update channels and releases]
+
+// Configuring access to a secured registry for the OpenShift Update Service
+include::../includes/config-access-for-sec-reg-osus.adoc[leveloffset=+1]
+
+[role="_additional-resources"]
+.Additional resources
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/registry/#images-configuration-cas_configuring-registry-operator[Configuring additional trust stores for image registry access]
+
+// Updating the global cluster pull secret
+include::../includes/images-update-global-pull-secret.adoc[leveloffset=+1]
+
+[role="_additional-resources"]
+.Additional resources
+* link:https://docs.redhat.com/en/documentation/openshift_cluster_manager/1-latest/html-single/managing_clusters/index#transferring-cluster-ownership_downloading-and-updating-pull-secrets[Transferring cluster ownership]
+
+// Installing the OpenShift Update Service Operator 
+include::../includes/installing-osus.adoc[leveloffset=+1]
+
+// Installing the OpenShift Update Service Operator by using the web console
+include::../includes/update-service-install-web-console.adoc[leveloffset=+2]
+
+// Installing the OpenShift Update Service Operator by using the CLI
+include::../includes/update-service-install-cli.adoc[leveloffset=+2]
+
+[role="_additional-resources"]
+.Additional resources
+* xref:olm-restricted-networks[Using Operator Lifecycle Manager in disconnected environments]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/operators/#olm-installing-operators-in-namespace[Installing Operators in your namespace]
+
+// Creating the OpenShift Update Service graph data container image
+include::../includes/update-service-graph-data.adoc[leveloffset=+1]
+
+// Creating an OpenShift Update Service application
+include::../includes/creating-osus.adoc[leveloffset=+1]
+
+// Creating an OpenShift Update Service application by using the web console
+include::../includes/update-service-create-service-web-console.adoc[leveloffset=+2]
+
+// Creating an OpenShift Update Service application by using the CLI
+include::../includes/update-service-create-service-cli.adoc[leveloffset=+2]
+
+// Configuring the Cluster Version Operator (CVO)
+include::../includes/update-service-configure-cvo.adoc[leveloffset=+1]
+
+[role="_additional-resources"]
+.Additional resources
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/networking/#enable-cluster-wide-proxy[Configuring the cluster-wide proxy]
+
+// Verifying your local OSUS installation
+include::../includes/verifying-local-osus-installation.adoc[leveloffset=+1]
+
+[role="_additional-resources"]
+.Additional resources
+* xref:olm-restricted-networks[Using Operator Lifecycle Manager in disconnected environments]
+
+[role="_additional-resources"]
+[id="additional-resources_{context}"]
+== Additional resources
+
+* xref:mirroring-ocp-image-repository[Mirroring {product-title} images]
+
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/updating_clusters/#updating-cluster-web-console[Updating a cluster using the web console]
+
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/updating_clusters/#updating-cluster-cli[Updating a cluster using the CLI]
+
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/updating_clusters/#control-plane-only-update[Performing a Control Plane Only update]
+
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/updating_clusters/#update-using-custom-machine-config-pools[Performing a canary rollout update]
+

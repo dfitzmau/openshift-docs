@@ -1,0 +1,13 @@
+:_mod-docs-content-type: ASSEMBLY
+[id="oc-mirror-v2-release-notes"]
+= oc-mirror release notes
+include::../includes/common-attributes.adoc[]
+:context: oc-mirror-v2-release-notes
+
+
+[role="_abstract"]
+The oc-mirror is an {oc-first} that mirrors {product-title} content and other images to a mirror registry.
+
+These release notes track the development of oc-mirror.
+
+include::../includes/oc-mirror-v2-release-notes-2-0-0.adoc[leveloffset=+1]

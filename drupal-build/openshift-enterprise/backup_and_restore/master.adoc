@@ -1,0 +1,192 @@
+= Backup and restore
+:product-author: Red Hat OpenShift Documentation Team
+:product-title: OpenShift Container Platform
+:product-version: 5.0
+:openshift-enterprise:
+:imagesdir: images
+:idseparator: -
+
+include::index.adoc[leveloffset=+1]
+
+include::graceful-cluster-shutdown.adoc[leveloffset=+1]
+
+include::graceful-cluster-restart.adoc[leveloffset=+1]
+
+include::hibernating-cluster.adoc[leveloffset=+1]
+
+== OADP Application backup and restore
+include::application_backup_and_restore/oadp-intro.adoc[leveloffset=+2]
+
+=== OADP release notes
+include::application_backup_and_restore/release-notes/oadp-1-6-release-notes.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/release-notes/oadp-upgrade-notes-1-6.adoc[leveloffset=+3]
+
+=== OADP performance
+include::application_backup_and_restore/oadp-performance/oadp-recommended-network-settings.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/oadp-features-plugins.adoc[leveloffset=+2]
+
+=== OADP use cases
+include::application_backup_and_restore/oadp-use-cases/oadp-usecase-backup-using-odf.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/oadp-use-cases/oadp-usecase-restore-different-namespace.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/oadp-use-cases/oadp-usecase-enable-ca-cert.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/oadp-use-cases/oadp-usecase-legacy-aws-plugin.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/oadp-use-cases/oadp-rosa-backup-restore.adoc[leveloffset=+3]
+
+=== Installing OADP
+include::application_backup_and_restore/installing/about-installing-oadp.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/installing/oadp-installing-operator.adoc[leveloffset=+3]
+
+=== Configuring OADP with AWS S3 compatible storage
+include::application_backup_and_restore/installing/installing-oadp-aws.adoc[leveloffset=+3]
+
+=== Configuring OADP with IBM Cloud
+include::application_backup_and_restore/installing/installing-oadp-ibm-cloud.adoc[leveloffset=+3]
+
+=== Configuring OADP with Azure
+include::application_backup_and_restore/installing/installing-oadp-azure.adoc[leveloffset=+3]
+
+=== Configuring OADP with Google Cloud
+include::application_backup_and_restore/installing/installing-oadp-gcp.adoc[leveloffset=+3]
+
+=== Configuring OADP with MCG
+include::application_backup_and_restore/installing/installing-oadp-mcg.adoc[leveloffset=+3]
+
+=== Configuring OADP with ODF
+include::application_backup_and_restore/installing/installing-oadp-ocs.adoc[leveloffset=+3]
+
+=== Configuring OADP with OpenShift Virtualization
+include::application_backup_and_restore/installing/installing-oadp-kubevirt.adoc[leveloffset=+3]
+
+=== Configuring OADP with multiple backup storage locations
+include::application_backup_and_restore/installing/configuring-oadp-multiple-bsl.adoc[leveloffset=+3]
+
+=== Configuring OADP with multiple Volume Snapshot Locations
+include::application_backup_and_restore/installing/configuring-oadp-multiple-vsl.adoc[leveloffset=+3]
+
+=== Uninstalling OADP
+include::application_backup_and_restore/installing/uninstalling-oadp.adoc[leveloffset=+3]
+
+=== OADP CLI plugin
+include::application_backup_and_restore/cli-tools/oadp-cli-plugin.adoc[leveloffset=+3]
+
+=== OADP backing up
+include::application_backup_and_restore/backing_up_and_restoring/backing-up-applications.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/backing_up_and_restoring/oadp-creating-backup-cr.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/backing_up_and_restoring/oadp-parallel-backup-processing-in-oadp.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/backing_up_and_restoring/oadp-enabling-parallel-backup-processing.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/backing_up_and_restoring/oadp-backing-up-pvs-csi-doc.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/backing_up_and_restoring/oadp-backing-up-applications-restic-doc.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/backing_up_and_restoring/oadp-creating-backup-hooks-doc.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/backing_up_and_restoring/oadp-scheduling-backups-doc.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/backing_up_and_restoring/oadp-deleting-backups.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/backing_up_and_restoring/oadp-about-kopia.adoc[leveloffset=+3]
+
+=== OADP restoring
+include::application_backup_and_restore/backing_up_and_restoring/restoring-applications.adoc[leveloffset=+3]
+
+=== OADP Self-Service
+include::application_backup_and_restore/oadp-self-service/oadp-self-service.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/oadp-self-service/oadp-self-service-cluster-admin-use-cases.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/oadp-self-service/oadp-self-service-namespace-admin-use-cases.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/oadp-self-service/oadp-self-service-troubleshooting.adoc[leveloffset=+3]
+
+=== OADP VMFR
+include::application_backup_and_restore/oadp-vmfr/oadp-vmfr.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/oadp-vmfr/oadp-using-vmfr.adoc[leveloffset=+3]
+
+=== OADP VMDP
+include::application_backup_and_restore/oadp-vmdp/oadp-vmdp.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/oadp-vmdp/oadp-using-vmdp.adoc[leveloffset=+3]
+
+=== OADP and ROSA
+include::application_backup_and_restore/oadp-rosa/oadp-rosa-backing-up-applications.adoc[leveloffset=+3]
+
+=== OADP and AWS STS
+include::application_backup_and_restore/aws-sts/oadp-aws-sts.adoc[leveloffset=+3]
+
+=== OADP and 3scale
+include::application_backup_and_restore/oadp-3scale/backing-up-and-restoring-3scale-api-management-by-using-oadp.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/oadp-3scale/backing-up-3scale-api-management-by-using-oadp.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/oadp-3scale/restoring-3scale-api-management-by-using-oadp.adoc[leveloffset=+3]
+
+=== OADP Data Mover
+include::application_backup_and_restore/installing/about-oadp-data-mover.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/installing/oadp-backup-restore-csi-snapshots.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/installing/configuring-backup-restore-pvc-datamover.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/installing/overriding-kopia-algorithms.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/oadp-api.adoc[leveloffset=+2]
+
+=== Advanced OADP features and functionalities
+include::application_backup_and_restore/oadp-advanced-topics/oadp-different-kubernetes-api-versions.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/oadp-advanced-topics/oadp-backing-up-data-one-cluster-restoring-another-cluster.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/oadp-advanced-topics/oadp-storage-class-mapping-main.adoc[leveloffset=+3]
+
+=== OADP troubleshooting
+include::application_backup_and_restore/troubleshooting/troubleshooting.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/troubleshooting/oadp-cli-tool.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/troubleshooting/pods-crash-or-restart-due-to-lack-of-memory-or-cpu.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/troubleshooting/restoring-workarounds-for-velero-backups-that-use-admission-webhooks.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/troubleshooting/oadp-installation-issues.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/troubleshooting/oadp-operator-issues.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/troubleshooting/oadp-timeouts.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/troubleshooting/backup-and-restore-cr-issues.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/troubleshooting/restic-issues.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/troubleshooting/oadp-data-protection-test.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/troubleshooting/using-the-must-gather-tool.adoc[leveloffset=+3]
+
+include::application_backup_and_restore/troubleshooting/oadp-monitoring.adoc[leveloffset=+3]
+
+== Control plane backup and restore
+include::control_plane_backup_and_restore/backing-up-etcd.adoc[leveloffset=+2]
+
+include::control_plane_backup_and_restore/replacing-healthy-etcd-member.adoc[leveloffset=+2]
+
+include::control_plane_backup_and_restore/replacing-unhealthy-etcd-member.adoc[leveloffset=+2]
+
+=== Disaster recovery
+include::control_plane_backup_and_restore/disaster_recovery/about-disaster-recovery.adoc[leveloffset=+3]
+
+include::control_plane_backup_and_restore/disaster_recovery/quorum-restoration.adoc[leveloffset=+3]
+
+include::control_plane_backup_and_restore/disaster_recovery/scenario-2-restoring-cluster-state.adoc[leveloffset=+3]
+
+include::control_plane_backup_and_restore/disaster_recovery/scenario-3-expired-certs.adoc[leveloffset=+3]

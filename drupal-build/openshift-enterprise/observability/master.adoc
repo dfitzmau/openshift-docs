@@ -1,0 +1,78 @@
+= Observability
+:product-author: Red Hat OpenShift Documentation Team
+:product-title: OpenShift Container Platform
+:product-version: 5.0
+:openshift-enterprise:
+:imagesdir: images
+:idseparator: -
+
+== Observability overview
+include::overview/index.adoc[leveloffset=+2]
+
+== Cluster Observability Operator
+include::cluster_observability_operator/cluster-observability-operator-overview.adoc[leveloffset=+2]
+
+== Monitoring
+include::monitoring/about-ocp-monitoring.adoc[leveloffset=+2]
+
+== Logging
+include::logging/about-logging.adoc[leveloffset=+2]
+
+== Distributed Tracing
+include::distr_tracing/distr-tracing-tempo-architecture.adoc[leveloffset=+2]
+
+== Red Hat build of OpenTelemetry
+include::otel/otel-architecture.adoc[leveloffset=+2]
+
+== Network Observability
+include::network_observability/network-observability-operator-release-notes.adoc[leveloffset=+2]
+
+include::network_observability/network-observability-overview.adoc[leveloffset=+2]
+
+include::network_observability/network-observability-automatic-installation.adoc[leveloffset=+2]
+
+include::network_observability/installing-operators.adoc[leveloffset=+2]
+
+include::network_observability/network-observability-kafka-operator-scaling-network-flow-collection.adoc[leveloffset=+2]
+
+include::network_observability/understanding-network-observability-operator.adoc[leveloffset=+2]
+
+include::network_observability/configuring-operator.adoc[leveloffset=+2]
+
+include::network_observability/network-observability-per-tenant-model.adoc[leveloffset=+2]
+
+include::network_observability/network-observability-network-policy.adoc[leveloffset=+2]
+
+include::network_observability/network-observability-dns-resolution-analysis.adoc[leveloffset=+2]
+
+include::network_observability/network-observability-optimizing-flowlogs-pipeline.adoc[leveloffset=+2]
+
+include::network_observability/observing-network-traffic.adoc[leveloffset=+2]
+
+include::network_observability/network-observability-health-rules.adoc[leveloffset=+2]
+
+include::network_observability/network-observability-monitoring-tls-traffic.adoc[leveloffset=+2]
+
+include::network_observability/metrics-alerts-dashboards.adoc[leveloffset=+2]
+
+include::network_observability/network-observability-operator-monitoring.adoc[leveloffset=+2]
+
+include::network_observability/network-observability-scheduling-resources.adoc[leveloffset=+2]
+
+include::network_observability/network-observability-secondary-networks.adoc[leveloffset=+2]
+
+=== Network Observability CLI
+include::network_observability/netobserv_cli/netobserv-cli-install.adoc[leveloffset=+3]
+
+include::network_observability/netobserv_cli/netobserv-cli-using.adoc[leveloffset=+3]
+
+include::network_observability/netobserv_cli/netobserv-cli-plaintext-capture.adoc[leveloffset=+3]
+
+include::network_observability/netobserv_cli/netobserv-cli-reference.adoc[leveloffset=+3]
+
+include::network_observability/network-observability-api-reference.adoc[leveloffset=+2]
+
+include::network_observability/troubleshooting-network-observability.adoc[leveloffset=+2]
+
+== Power Monitoring
+include::power_monitoring/about-power-monitoring.adoc[leveloffset=+2]

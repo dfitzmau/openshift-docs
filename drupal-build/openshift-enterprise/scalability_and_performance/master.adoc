@@ -1,0 +1,78 @@
+= Scalability and performance
+:product-author: Red Hat OpenShift Documentation Team
+:product-title: OpenShift Container Platform
+:product-version: 5.0
+:openshift-enterprise:
+:imagesdir: images
+:idseparator: -
+
+include::index.adoc[leveloffset=+1]
+
+== Recommended performance and scalability practices
+include::recommended-performance-scale-practices/recommended-control-plane-practices.adoc[leveloffset=+2]
+
+include::recommended-performance-scale-practices/increasing-aws-flavor-size.adoc[leveloffset=+2]
+
+include::recommended-performance-scale-practices/recommended-infrastructure-practices.adoc[leveloffset=+2]
+
+include::telco-core-rds.adoc[leveloffset=+1]
+
+include::telco-ran-du-rds.adoc[leveloffset=+1]
+
+include::telco-hub-rds.adoc[leveloffset=+1]
+
+== Comparing cluster configurations
+include::cluster-compare/understanding-the-cluster-compare-plugin.adoc[leveloffset=+2]
+
+include::cluster-compare/installing-cluster-compare-plugin.adoc[leveloffset=+2]
+
+include::cluster-compare/using-the-cluster-compare-plugin.adoc[leveloffset=+2]
+
+include::cluster-compare/creating-a-reference-configuration.adoc[leveloffset=+2]
+
+include::cluster-compare/advanced-ref-config-customization.adoc[leveloffset=+2]
+
+include::cluster-compare/troubleshooting-cluster-comparisons.adoc[leveloffset=+2]
+
+include::planning-your-environment-according-to-object-maximums.adoc[leveloffset=+1]
+
+include::compute-resource-quotas.adoc[leveloffset=+1]
+
+include::ibm-z-recommended-host-practices.adoc[leveloffset=+1]
+
+include::using-node-tuning-operator.adoc[leveloffset=+1]
+
+include::using-cpu-manager.adoc[leveloffset=+1]
+
+include::cnf-numa-aware-scheduling.adoc[leveloffset=+1]
+
+== Scalability and performance optimization
+include::optimization/optimizing-storage.adoc[leveloffset=+2]
+
+include::optimization/routing-optimization.adoc[leveloffset=+2]
+
+include::optimization/optimizing-networking.adoc[leveloffset=+2]
+
+include::optimization/optimizing-cpu-usage.adoc[leveloffset=+2]
+
+include::managing-bare-metal-hosts.adoc[leveloffset=+1]
+
+include::what-huge-pages-do-and-how-they-are-consumed-by-apps.adoc[leveloffset=+1]
+
+include::cnf-understanding-low-latency.adoc[leveloffset=+1]
+
+include::cnf-tuning-low-latency-nodes-with-perf-profile.adoc[leveloffset=+1]
+
+include::cnf-reserving-cpus-for-ovs-dpdk.adoc[leveloffset=+1]
+
+include::cnf-tuning-low-latency-hosted-cp-nodes-with-perf-profile.adoc[leveloffset=+1]
+
+include::cnf-provisioning-low-latency-workloads.adoc[leveloffset=+1]
+
+include::cnf-debugging-low-latency-tuning-status.adoc[leveloffset=+1]
+
+include::cnf-performing-platform-verification-latency-tests.adoc[leveloffset=+1]
+
+include::scaling-worker-latency-profiles.adoc[leveloffset=+1]
+
+include::enabling-workload-partitioning.adoc[leveloffset=+1]

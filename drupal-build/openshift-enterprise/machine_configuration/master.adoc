@@ -1,0 +1,33 @@
+= Machine configuration
+:product-author: Red Hat OpenShift Documentation Team
+:product-title: OpenShift Container Platform
+:product-version: 5.0
+:openshift-enterprise:
+:imagesdir: images
+:idseparator: -
+
+include::index.adoc[leveloffset=+1]
+
+include::machine-configs-configure.adoc[leveloffset=+1]
+
+include::machine-config-node-disruption.adoc[leveloffset=+1]
+
+include::machine-configs-custom.adoc[leveloffset=+1]
+
+include::machine-config-pin-preload-images-about.adoc[leveloffset=+1]
+
+include::mco-update-boot-images.adoc[leveloffset=+1]
+
+include::mco-update-boot-skew-mgmt.adoc[leveloffset=+1]
+
+include::mco-update-boot-images-manual.adoc[leveloffset=+1]
+
+include::machine-config-custom-mcp.adoc[leveloffset=+1]
+
+include::machine-configs-garbage-collection.adoc[leveloffset=+1]
+
+include::mco-coreos-layering.adoc[leveloffset=+1]
+
+include::mco-image-streams.adoc[leveloffset=+1]
+
+include::machine-config-daemon-metrics.adoc[leveloffset=+1]

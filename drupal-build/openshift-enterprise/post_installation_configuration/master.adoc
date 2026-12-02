@@ -1,0 +1,120 @@
+= Postinstallation configuration
+:product-author: Red Hat OpenShift Documentation Team
+:product-title: OpenShift Container Platform
+:product-version: 5.0
+:openshift-enterprise:
+:imagesdir: images
+:idseparator: -
+
+include::index.adoc[leveloffset=+1]
+
+include::configuring-private-cluster.adoc[leveloffset=+1]
+
+== Configuring multi-architecture compute machines on an OpenShift cluster
+include::configuring-multi-arch-compute-machines/multi-architecture-configuration.adoc[leveloffset=+2]
+
+include::configuring-multi-arch-compute-machines/creating-multi-arch-compute-nodes-aws.adoc[leveloffset=+2]
+
+include::configuring-multi-arch-compute-machines/creating-multi-arch-compute-nodes-azure.adoc[leveloffset=+2]
+
+include::configuring-multi-arch-compute-machines/creating-multi-arch-compute-nodes-google-cloud.adoc[leveloffset=+2]
+
+include::configuring-multi-arch-compute-machines/creating-multi-arch-compute-nodes-bare-metal.adoc[leveloffset=+2]
+
+include::configuring-multi-arch-compute-machines/creating-multi-arch-compute-nodes-ibm-z.adoc[leveloffset=+2]
+
+include::configuring-multi-arch-compute-machines/creating-multi-arch-compute-nodes-ibm-z-lpar.adoc[leveloffset=+2]
+
+include::configuring-multi-arch-compute-machines/creating-multi-arch-compute-nodes-ibm-z-kvm.adoc[leveloffset=+2]
+
+include::configuring-multi-arch-compute-machines/creating-multi-arch-compute-nodes-ibm-power.adoc[leveloffset=+2]
+
+include::configuring-multi-arch-compute-machines/multi-architecture-compute-managing.adoc[leveloffset=+2]
+
+include::configuring-multi-arch-compute-machines/multiarch-tuning-operator.adoc[leveloffset=+2]
+
+include::configuring-multi-arch-compute-machines/multi-arch-tuning-operator-release-notes.adoc[leveloffset=+2]
+
+include::cluster-tasks.adoc[leveloffset=+1]
+
+include::node-tasks.adoc[leveloffset=+1]
+
+include::post-install-network-configuration.adoc[leveloffset=+1]
+
+include::post-install-image-config.adoc[leveloffset=+1]
+
+include::post-install-storage-configuration.adoc[leveloffset=+1]
+
+include::preparing-for-users.adoc[leveloffset=+1]
+
+include::changing-cloud-credentials-configuration.adoc[leveloffset=+1]
+
+include::configuring-alert-notifications.adoc[leveloffset=+1]
+
+include::converting-to-disconnected.adoc[leveloffset=+1]
+
+== Day 2 operations for OpenShift Container Platform clusters
+include::day_2_core_cnf_clusters/telco-day-2-welcome.adoc[leveloffset=+2]
+
+=== Upgrading OpenShift Container Platform clusters
+include::day_2_core_cnf_clusters/updating/update-welcome.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/updating/update-api.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/updating/update-ocp-update-prep.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/updating/update-cnf-update-prep.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/updating/update-before-the-update.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/updating/update-completing-the-control-plane-only-update.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/updating/update-completing-the-y-stream-update.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/updating/update-completing-the-z-stream-update.adoc[leveloffset=+3]
+
+=== Upgrading OpenShift Container Platform clusters with RHACM and TALM
+include::day_2_core_cnf_clusters/updating/update-rhacm-talm-overview.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/updating/update-rhacm-talm-preparing-policies.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/updating/update-rhacm-talm-worker-batching.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/updating/update-rhacm-talm-health-checks.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/updating/update-rhacm-talm-worker-management.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/updating/update-rhacm-talm-operator-coordination.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/updating/update-rhacm-talm-z-stream.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/updating/update-rhacm-talm-y-stream.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/updating/update-rhacm-talm-eus.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/updating/update-rhacm-talm-troubleshooting.adoc[leveloffset=+3]
+
+=== Troubleshooting and maintaining OpenShift Container Platform clusters
+include::day_2_core_cnf_clusters/troubleshooting/troubleshooting-intro.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/troubleshooting/troubleshooting-general-troubleshooting.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/troubleshooting/troubleshooting-cluster-maintenance.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/troubleshooting/troubleshooting-security.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/troubleshooting/troubleshooting-cert-maintenance.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/troubleshooting/troubleshooting-mco.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/troubleshooting/troubleshooting-bmn-maintenance.adoc[leveloffset=+3]
+
+=== Observability
+include::day_2_core_cnf_clusters/observability/observability.adoc[leveloffset=+3]
+
+=== Security
+include::day_2_core_cnf_clusters/security/security-basics.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/security/security-host-sec.adoc[leveloffset=+3]
+
+include::day_2_core_cnf_clusters/security/security-sec-context-constraints.adoc[leveloffset=+3]

@@ -1,0 +1,86 @@
+= Edge computing
+:product-author: Red Hat OpenShift Documentation Team
+:product-title: OpenShift Container Platform
+:product-version: 5.0
+:openshift-enterprise:
+:imagesdir: images
+:idseparator: -
+
+include::ztp-deploying-far-edge-clusters-at-scale.adoc[leveloffset=+1]
+
+include::ztp-preparing-the-hub-cluster.adoc[leveloffset=+1]
+
+include::ztp-updating-gitops.adoc[leveloffset=+1]
+
+include::ztp-deploying-far-edge-sites.adoc[leveloffset=+1]
+
+include::ztp-manual-install.adoc[leveloffset=+1]
+
+include::ztp-migrate-clusterinstance.adoc[leveloffset=+1]
+
+include::ztp-reference-cluster-configuration-for-vdu.adoc[leveloffset=+1]
+
+include::ztp-vdu-validating-cluster-tuning.adoc[leveloffset=+1]
+
+include::ztp-advanced-install-ztp.adoc[leveloffset=+1]
+
+== Managing cluster policies with PolicyGenerator resources
+include::policygenerator_for_ztp/ztp-configuring-managed-clusters-policygenerator.adoc[leveloffset=+2]
+
+include::policygenerator_for_ztp/ztp-advanced-policygenerator-config.adoc[leveloffset=+2]
+
+include::policygenerator_for_ztp/ztp-talm-updating-managed-policies-pg.adoc[leveloffset=+2]
+
+== Managing cluster policies with PolicyGenTemplate resources
+include::policygentemplate_for_ztp/ztp-configuring-managed-clusters-policies.adoc[leveloffset=+2]
+
+include::policygentemplate_for_ztp/ztp-advanced-policy-config.adoc[leveloffset=+2]
+
+include::policygentemplate_for_ztp/ztp-talm-updating-managed-policies.adoc[leveloffset=+2]
+
+include::ztp-using-hub-cluster-templates.adoc[leveloffset=+1]
+
+include::cnf-talm-for-cluster-upgrades.adoc[leveloffset=+1]
+
+include::ztp-sno-additional-worker-node.adoc[leveloffset=+1]
+
+include::ztp-precaching-tool.adoc[leveloffset=+1]
+
+== Image-based upgrade for single-node OpenShift clusters
+include::image_based_upgrade/cnf-understanding-image-based-upgrade.adoc[leveloffset=+2]
+
+=== Preparing for an image-based upgrade for single-node OpenShift clusters
+include::image_based_upgrade/preparing_for_image_based_upgrade/cnf-image-based-upgrade-shared-container-partition.adoc[leveloffset=+3]
+
+include::image_based_upgrade/preparing_for_image_based_upgrade/cnf-image-based-upgrade-install-operators.adoc[leveloffset=+3]
+
+include::image_based_upgrade/preparing_for_image_based_upgrade/cnf-image-based-upgrade-generate-seed.adoc[leveloffset=+3]
+
+include::image_based_upgrade/preparing_for_image_based_upgrade/cnf-image-based-upgrade-prep-resources.adoc[leveloffset=+3]
+
+include::image_based_upgrade/preparing_for_image_based_upgrade/ztp-image-based-upgrade-prep-resources.adoc[leveloffset=+3]
+
+include::image_based_upgrade/preparing_for_image_based_upgrade/cnf-image-based-upgrade-auto-image-cleanup.adoc[leveloffset=+3]
+
+include::image_based_upgrade/cnf-image-based-upgrade-base.adoc[leveloffset=+2]
+
+include::image_based_upgrade/ztp-image-based-upgrade.adoc[leveloffset=+2]
+
+== Image-based installation for single-node OpenShift
+include::image_base_install/ibi-understanding-image-based-install.adoc[leveloffset=+2]
+
+include::image_base_install/ibi-preparing-for-image-based-install.adoc[leveloffset=+2]
+
+include::image_base_install/ibi-factory-image-based-install.adoc[leveloffset=+2]
+
+=== Deploying single-node OpenShift clusters
+include::image_base_install/ibi_deploying_sno_clusters/ibi-edge-image-based-install.adoc[leveloffset=+3]
+
+include::image_base_install/ibi_deploying_sno_clusters/ibi-edge-image-based-install-standalone.adoc[leveloffset=+3]
+
+== Network reconfiguration for single-node OpenShift
+include::sno_ip_configuration/cnf-understanding-sno-ip-configuration.adoc[leveloffset=+2]
+
+include::sno_ip_configuration/cnf-configuring-sno-ip-configuration.adoc[leveloffset=+2]
+
+include::sno_ip_configuration/cnf-troubleshooting-sno-ip-configuration.adoc[leveloffset=+2]

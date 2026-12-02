@@ -1,0 +1,80 @@
+:_mod-docs-content-type: ASSEMBLY
+[id="installing-restricted-networks-aws-installer-provisioned"]
+= Installing a cluster on AWS in a disconnected environment
+include::../../includes/common-attributes.adoc[]
+:context: installing-restricted-networks-aws-installer-provisioned
+
+
+[role="_abstract"]
+You can install a cluster on {aws-first} in a restricted network by creating an internal mirror of the installation release content on an existing {aws-short} Virtual Private Cloud (VPC). By using this configuration, you can deploy a cluster in an environment with limited internet connectivity to help ensure compliance with security policies.
+
+include::../../includes/installing-aws-restricted-prereqs.adoc[leveloffset=+1]
+
+include::../../includes/installation-about-restricted-network.adoc[leveloffset=+1]
+
+include::../../includes/installation-custom-aws-vpc.adoc[leveloffset=+1]
+
+include::../../includes/installation-initializing.adoc[leveloffset=+1]
+
+[role="_additional-resources"]
+.Additional resources
+* xref:installation-config-parameters-aws[Installation configuration parameters for AWS]
+
+include::../../includes/installation-minimum-resource-requirements.adoc[leveloffset=+2]
+
+[role="_additional-resources"]
+.Additional resources
+
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/scalability_and_performance/#optimizing-storage[Optimizing storage]
+
+include::../../includes/installing-aws-managing-dns-solution.adoc[leveloffset=+2]
+
+include::../../includes/installation-aws-config-yaml-customizations.adoc[leveloffset=+2]
+
+[role="_additional-resources"]
+.Additional resources
+
+* xref:installation-config-parameters-aws[Installation configuration parameters for AWS]
+
+include::../../includes/installation-configure-proxy.adoc[leveloffset=+2]
+
+
+// Alternatives to storing administrator-level secrets in the kube-system project
+include::../../includes/installing-aws-alternatives-storing-secrets.adoc[leveloffset=+1]
+
+//Manually creating long-term credentials
+include::../../includes/manually-create-identity-access-management.adoc[leveloffset=+2]
+
+//Supertask: Configuring an AWS cluster to use short-term credentials
+include::../../includes/config-aws-short-term-creds.adoc[leveloffset=+2]
+
+//Task part 1: Configuring the Cloud Credential Operator utility
+include::../../includes/cco-ccoctl-configuring.adoc[leveloffset=+3]
+
+//Task part 2a: Creating the required AWS resources all at once
+include::../../includes/cco-ccoctl-creating-at-once.adoc[leveloffset=+3]
+
+//Task part 2b: Creating the required AWS resources individually
+include::../../includes/cco-ccoctl-creating-individually.adoc[leveloffset=+3]
+
+//Task part 3: Incorporating the Cloud Credential Operator utility manifests
+include::../../includes/cco-ccoctl-install-creating-manifests.adoc[leveloffset=+3]
+
+include::../../includes/installation-launching-installer.adoc[leveloffset=+1]
+
+include::../../includes/installation-aws-provisioning-dns-records.adoc[leveloffset=+1]
+
+include::../../includes/cli-logging-in-kubeadmin.adoc[leveloffset=+1]
+
+include::../../includes/olm-restricted-networks-configuring-operatorhub.adoc[leveloffset=+1]
+
+[role="_additional-resources"]
+[id="additional-resources_{context}"]
+== Additional resources
+
+* xref:validating-an-installation[Validating an installation]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/postinstallation_configuration/#available_cluster_customizations[Customize your cluster]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/postinstallation_configuration/#post-install-must-gather-disconnected[Configure image streams]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/disconnected_environments/#olm-restricted-networks[Using Operator Lifecycle Manager in disconnected environments]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/images/#images-configuration-cas_image-configuration[Configuring additional trust stores]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/support/#remote-health-reporting[Enable or disable remote health reporting]

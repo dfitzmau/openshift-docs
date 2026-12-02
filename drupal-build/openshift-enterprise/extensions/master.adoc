@@ -1,0 +1,44 @@
+= Extensions
+:product-author: Red Hat OpenShift Documentation Team
+:product-title: OpenShift Container Platform
+:product-version: 5.0
+:openshift-enterprise:
+:imagesdir: images
+:idseparator: -
+
+include::index.adoc[leveloffset=+1]
+
+== Architecture
+include::arch/components.adoc[leveloffset=+2]
+
+include::arch/operator-controller.adoc[leveloffset=+2]
+
+include::arch/catalogd.adoc[leveloffset=+2]
+
+include::of-terms.adoc[leveloffset=+1]
+
+== Catalogs
+include::catalogs/fbc.adoc[leveloffset=+2]
+
+include::catalogs/rh-catalogs.adoc[leveloffset=+2]
+
+include::catalogs/managing-catalogs.adoc[leveloffset=+2]
+
+include::catalogs/catalog-content-resolution.adoc[leveloffset=+2]
+
+include::catalogs/creating-catalogs.adoc[leveloffset=+2]
+
+include::catalogs/disconnected-catalogs.adoc[leveloffset=+2]
+
+== Cluster extensions
+include::ce/olmv1-supported-extensions.adoc[leveloffset=+2]
+
+include::ce/managing-ce.adoc[leveloffset=+2]
+
+include::ce/olmv1-configuring-extensions.adoc[leveloffset=+2]
+
+include::ce/user-access-resources.adoc[leveloffset=+2]
+
+include::ce/update-paths.adoc[leveloffset=+2]
+
+include::ce/crd-upgrade-safety.adoc[leveloffset=+2]

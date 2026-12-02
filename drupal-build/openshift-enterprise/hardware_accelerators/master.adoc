@@ -1,0 +1,17 @@
+= Hardware accelerators
+:product-author: Red Hat OpenShift Documentation Team
+:product-title: OpenShift Container Platform
+:product-version: 5.0
+:openshift-enterprise:
+:imagesdir: images
+:idseparator: -
+
+include::about-hardware-accelerators.adoc[leveloffset=+1]
+
+include::nvidia-gpu-architecture.adoc[leveloffset=+1]
+
+include::amd-gpu-operator.adoc[leveloffset=+1]
+
+include::gaudi-ai-accelerator.adoc[leveloffset=+1]
+
+include::rdma-remote-direct-memory-access.adoc[leveloffset=+1]

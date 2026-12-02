@@ -1,0 +1,70 @@
+:_mod-docs-content-type: ASSEMBLY
+[id="architecture-overview"]
+= Architecture overview
+
+include::includes/common-attributes.adoc[]
+ifdef::openshift-dedicated,openshift-rosa[]
+include::_attributes/attributes-openshift-dedicated.adoc[]
+endif::openshift-dedicated,openshift-rosa[]
+:context: architecture-overview
+
+
+[role="_abstract"]
+{product-title} is a cloud-based Kubernetes platform that provides the foundational architecture to build, deploy, and manage enterprise container workloads.
+
+To learn more about {product-title} and Kubernetes, see "Product architecture".
+
+include::includes/openshift-architecture-common-terms.adoc[leveloffset=+1]
+
+[role="_additional-resources"]
+.Additional resources
+
+* xref:architecture[Product architecture]
+// Topic not included in the OSD/ROSA docs
+ifndef::openshift-dedicated,openshift-rosa[]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/networking/#understanding-networking[{product-title} networking]
+endif::openshift-dedicated,openshift-rosa[]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/storage/#index[{product-title} storage]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/authentication_and_authorization/#index[{product-title} authentication]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/operators/#olm-understanding-olm[OLM]
+// Topic not included in the OSD/ROSA docs
+ifndef::openshift-dedicated,openshift-rosa[]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/updating_clusters/#understanding-openshift-updates[Introduction to OpenShift updates]
+endif::openshift-dedicated,openshift-rosa[]
+
+ifdef::openshift-dedicated,openshift-rosa[]
+include::modules/sd-vs-ocp.adoc[leveloffset=+1]
+
+endif::openshift-dedicated,openshift-rosa[]
+
+ifndef::openshift-dedicated,openshift-rosa[]
+include::includes/about-installation-and-updates.adoc[leveloffset=+1]
+
+endif::openshift-dedicated,openshift-rosa[]
+
+include::includes/about-control-planes.adoc[leveloffset=+1]
+
+include::includes/about-containerized-applications-for-developers.adoc[leveloffset=+1]
+
+ifndef::openshift-dedicated,openshift-rosa[]
+include::includes/coreos-and-ignition.adoc[leveloffset=+1]
+
+endif::openshift-dedicated,openshift-rosa[]
+
+include::includes/about-admission-plug-ins.adoc[leveloffset=+1]
+
+include::includes/architecture-about-cgroup-v2.adoc[leveloffset=+1]
+
+[role="_additional-resources"]
+[id="additional-resources_{context}"]
+== Additional resources
+
+ifndef::openshift-dedicated,openshift-rosa[]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/hosted_control_planes/#hcp-overview[{hcp-capital} overview]
+* xref:architecture-installation[Installation and update]
+* xref:architecture-rhcos[{op-system-first} architecture]
+endif::openshift-dedicated,openshift-rosa[]
+* xref:understanding-development[Understanding {product-title} development]
+* xref:admission-plug-ins[Admission plugins]
+* link:https://www.kernel.org/doc/html/latest/admin-guide/cgroup-v2.html[Linux control group version 2]
+* link:https://www.kernel.org/doc/html/latest/accounting/psi.html[Pressure Stall Information]

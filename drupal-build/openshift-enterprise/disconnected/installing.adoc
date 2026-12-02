@@ -1,0 +1,67 @@
+:_mod-docs-content-type: ASSEMBLY
+[id="installing-disconnected-environments"]
+= Installing a cluster in a disconnected environment
+include::includes/common-attributes.adoc[]
+:context: installing-disconnected-environments
+
+
+[role="_abstract"]
+You can install an {product-title} cluster in a disconnected environment, choosing the installation method and infrastructure that best suits your requirements.
+This includes installing {product-title} on either on-premise hardware or on a cloud hosting service such as Amazon Web Services (AWS).
+
+The following sections outline all of the supported methods for installing a cluster in a disconnected environment.
+
+[NOTE]
+====
+To learn about other requirements for installing a cluster using a particular method, be sure to review other content in the procedure's respective section of the documentation.
+
+For example, if you plan to install a cluster on {aws-short} with installer-provisioned infrastructure, see "Configuring an AWS account" and "Preparing to install a cluster on {aws-short}".
+====
+// Not sure if the sentence above should be a note or just plain text.
+
+
+ifndef::openshift-origin[]
+//Installing a cluster with the Agent-based Installer
+include::includes/installing-agent-based-installer.adoc[leveloffset=+1]
+endif::openshift-origin[]
+
+//Installing a cluster on AWS
+include::includes/installing-aws.adoc[leveloffset=+1]
+
+//Installing a cluster on Azure
+include::includes/installing-azure.adoc[leveloffset=+1]
+
+//Installing a cluster on GCP
+include::includes/installing-gcp.adoc[leveloffset=+1]
+
+ifndef::openshift-origin[]
+//Installing a cluster on IBM Cloud
+include::includes/installing-ibm-cloud.adoc[leveloffset=+1]
+endif::openshift-origin[]
+
+//Installing a cluster on Nutanix
+include::includes/installing-nutanix.adoc[leveloffset=+1]
+
+//Installing a bare-metal cluster
+include::includes/installing-baremetal.adoc[leveloffset=+1]
+
+ifndef::openshift-origin[]
+//Installing a cluster on IBM Z or IBM LinuxONE
+include::includes/installing-ibm-z.adoc[leveloffset=+1]
+
+//Installing a cluster on IBM Power
+include::includes/installing-ibm-power.adoc[leveloffset=+1]
+endif::openshift-origin[]
+
+//Installing a cluster on OpenStack
+include::includes/installing-openstack.adoc[leveloffset=+1]
+
+//Installing a cluster on vSphere
+include::includes/installing-vsphere.adoc[leveloffset=+1]
+
+[role="_additional-resources"]
+[id="additional-resources_{context}"]
+== Additional resources
+
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/installing/#installing-aws-account[Configuring an AWS account]
+* link:https://access.redhat.com/documentation/en-us/openshift_container_platform/5.0/html-single/installing/#ipi-aws-preparing-to-install[Preparing to install a cluster on {aws-short}]

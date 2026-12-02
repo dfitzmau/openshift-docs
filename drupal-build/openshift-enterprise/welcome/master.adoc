@@ -1,0 +1,25 @@
+= Overview
+:product-author: Red Hat OpenShift Documentation Team
+:product-title: OpenShift Container Platform
+:product-version: 5.0
+:openshift-enterprise:
+:imagesdir: images
+:idseparator: -
+
+include::index.adoc[leveloffset=+1]
+
+include::ocp-overview.adoc[leveloffset=+1]
+
+include::learn_more_about_openshift.adoc[leveloffset=+1]
+
+include::kubernetes-overview.adoc[leveloffset=+1]
+
+include::openshift-editions.adoc[leveloffset=+1]
+
+include::glossary.adoc[leveloffset=+1]
+
+include::oke_about.adoc[leveloffset=+1]
+
+include::providing-feedback-on-red-hat-documentation.adoc[leveloffset=+1]
+
+include::legal-notice.adoc[leveloffset=+1]
